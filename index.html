@@ -2,110 +2,45 @@
 <html lang="ar" dir="rtl">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>DOOM WAR | الإصدار النهائي</title>
     <style>
-        :root {
-            --red: #ff003c;
-            --blue: #007bff;
-            --dark: #0a0a0a;
-            --card: #161616;
-            --text: #e0e0e0;
-        }
-        body {
-            background-color: var(--dark);
-            color: var(--text);
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            margin: 0;
-            padding: 0;
-            line-height: 1.8;
-        }
-        header {
-            height: 80vh;
-            display: flex;
-            flex-direction: column;
-            justify-content: center;
-            align-items: center;
-            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), radial-gradient(circle, #220000 0%, #000000 100%);
-            text-align: center;
-            padding: 20px;
-        }
-        .main-title {
-            font-size: 5rem;
-            font-weight: 900;
-            margin: 0;
-            background: linear-gradient(to right, var(--red), var(--blue));
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-            text-transform: uppercase;
-        }
-        .subtitle { font-size: 1.5rem; color: #888; margin-top: 10px; }
+        :root { --accent: #ff003c; --bg: #0a0a0a; }
+        body { background: var(--bg); color: #fff; font-family: 'Segoe UI', sans-serif; margin: 0; padding: 0; }
+        
+        .header { height: 50vh; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; }
+        .header h1 { font-size: 5rem; letter-spacing: 5px; color: var(--accent); margin: 0; }
+        .header p { font-size: 1.2rem; color: #888; }
 
-        .content-section {
-            max-width: 900px;
-            margin: 50px auto;
-            padding: 40px;
-            background: var(--card);
-            border-left: 5px solid var(--red);
-            border-radius: 8px;
-        }
-        h2 { color: var(--red); font-size: 2.5rem; }
+        .section { max-width: 800px; margin: 50px auto; padding: 20px; text-align: center; line-height: 2; }
+        .section h2 { color: var(--accent); font-size: 2rem; margin-bottom: 30px; }
 
-        .download-section {
-            text-align: center;
-            padding: 100px 20px;
-            background: linear-gradient(0deg, #111, var(--dark));
-        }
-        .dl-btn {
-            display: inline-block;
-            padding: 20px 60px;
-            background: var(--red);
-            color: white;
-            font-size: 1.5rem;
-            font-weight: bold;
-            text-decoration: none;
-            border-radius: 50px;
-            transition: 0.3s;
-            box-shadow: 0 0 20px rgba(255, 0, 60, 0.4);
-        }
-        .dl-btn:hover {
-            transform: scale(1.05);
-            background: var(--blue);
-            box-shadow: 0 0 30px rgba(0, 123, 255, 0.6);
-        }
+        .download { padding: 80px; text-align: center; }
+        .btn { padding: 15px 40px; background: #fff; color: #000; text-decoration: none; font-weight: bold; border-radius: 2px; transition: 0.3s; }
+        .btn:hover { background: var(--accent); color: #fff; }
     </style>
 </head>
 <body>
 
-<header>
-    <h1 class="main-title">DOOM WAR</h1>
-    <p class="subtitle">جرب العبه تحت
-و ادخل سيرفرنا الديسكورد
-<h1>https://discord.gg/gh4G9WpwYr</h1>
-</p>
-</header>
+    <div class="header">
+        <h1>DOOM WAR</h1>
+        <p>مشروع قتالي متكامل</p>
+    </div>
 
-<div class="content-section">
-    <h2>قصه التطوير</h2>
-    <p>
-        اللعبه الحين صارت قصه ثانيه وصارت رهيبه بكل تفاصيلها. اول شي صار فيه ايقونه جديده فخمه تعبر عن هويتها بالوان الاحمر والازرق مع شعار البرج والاسم بشكل بكسل واضح. وفي اللوبي صار فيه زر الجير فوق يمين يفتح شاشه كامله للتعديل على البطل وتلبيسه دروع مختلفه من جلد او حديد او ذهب او الماس مع امكانيه تغيير لونه بكل حريه واضافه سحر يخلي حوله توهج ملون، وكل هذي الاختيارات تنحفظ تلقائيا بالجهاز وما تضيع حتى لو تسكر الجوال.
-    </p>
-    <p>
-        بالنسبه للاكشن، محرك اللعبه صار يولد جزيئات اكثر بعشر مرات من قبل؛ يعني العدو لما يموت ينفجر بشكل دموي يملي الشاشه وتتحرك القطع مع الجاذبيه، والشاشه تهتز بقوه مع كل ضربه وانفجار عشان تحس بالحماس. والاعداء صار عندهم الوان عشوائيه، وفيه احتمال يطلع عدو بطل حجمه كبير وقوته دبل وعنده هاله توهج.
-    </p>
-    <p>
-        وبالنسبه للموجه عشرين صار فيه بروتوكول نصر خاص يخلي اللحظه الاخيره تمشي بالتصوير البطيء وتطلع شاشه نصر معدنيه فخمه تعرض الوقت والنتائج وتعطيك عملات ارجنت وتفتح لك رتبه ناجي تظهر باللوبي، وبالمستقبل تقدر تكمل بعد الموجه عشرين بصعوبه لا نهائيه.
-    </p>
-    <p>
-        وبالنسبه للمشاكل كل شي انحل الحين وما عاد فيه ايرور بالموارد او ملفات ناقصه، والقلتش اللي كان ينقز الموجات لما تسكر الجوال وتفتحه تم القضاء عليه، وصارت اللعبه توقف بمجرد ما تطلع منها، والمنصه اللي كانت تطلع فوق راس البطل نزلت تحت رجوله بشكل طبيعي، وحتى وجه الزعيم القديم انشال عشان تركز على القتال الصافي. اللعبه الحين جاهزه ومستقره وتجربتها صارت ممتعه وقويه وما فيها اي عوائق تقنيه.
-    </p>
-</div>
+    <div class="section">
+        <h2>نظرة عامة على التطوير</h2>
+        <p>
+            تغير مسار اللعبة بشكل جذري لتقدم تجربة فريدة. تم تصميم ايقونة جديدة بهوية بصرية مميزة تعبر عن جوهر البرج. في لوبي اللعبة يجد اللاعب الان زر الجير الخاص بفتح شاشه التعديل على البطل حيث يمكن تغيير الدروع والوانها واضافة تأثير التوهج مع نظام حفظ تلقائي لبيانات اللاعب.
+        </p>
+        <p>
+            على مستوى الاكشن تم تطوير المحرك ليولد جزيئات بصرية ضخمة مع دمج فيزيائي كامل يؤثر على حركه الاعداء واهتزاز الشاشه. كما تم تعديل نظام الاعداء لتقديم تنوع عشوائي مع وجود احتمال ظهور زعيم بقوة مضاعفة وهاله ضوئية.
+        </p>
+        <p>
+            شهدت الموجه عشرين اضافة بروتوكول النصر الذي يدمج التصوير البطيء مع شاشه نتائج معدنية تمنح رتبة ناجي مع عملات ارجنت. جميع المشاكل التقنية السابقة تم حلها مع استقرار كامل في الاداء وازالة كافة الاخطاء البرمجية السابقة.
+        </p>
+    </div>
 
-<div class="download-section">
-    <h2>حمل الحين</h2>
-    <p>العبه بيتا يعني يمكن تلقى قلتشات</p>
-    <a href="https://drive.google.com/file/d/1DIdDHd6jwyjS9DAfRqh8TUiLyyC6bwtS/view?usp=sharing" target="_blank" class="dl-btn">حمل العبه</a>
-</div>
+    <div class="download">
+        <a href="https://drive.google.com/file/d/1DIdDHd6jwyjS9DAfRqh8TUiLyyC6bwtS/view?usp=sharing" target="_blank" class="btn">تحميل اللعبة</a>
+    </div>
 
 </body>
 </html>
